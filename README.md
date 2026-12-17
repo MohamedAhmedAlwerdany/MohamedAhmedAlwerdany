@@ -78,10 +78,8 @@ A simple audio player developed using C++ and HTML.
 
 - LinkedIn: https://www.linkedin.com/in/mohamed-alwerdany-79180538b?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - Portfolio: https://mohamed-alwerdany-ai-portfolio.lovable.app
-- Gmail:
- mohamedalwerdany91@gmail.com 
--Phone: 
-01114187466
+- Gmail: mohamedalwerdany91@gmail.com 
+-Phone: 01114187466
 
 
 ---
