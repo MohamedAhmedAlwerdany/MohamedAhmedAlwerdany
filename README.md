@@ -76,8 +76,8 @@ A simple audio player developed using C++ and HTML.
 
 ## 📫 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile link here.
-- Portfolio: Add your portfolio website link here.
+- LinkedIn: https://www.linkedin.com/in/mohamed-alwerdany-79180538b?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Portfolio: https://mohamed-alwerdany-ai-portfolio.lovable.app
 
 ---
 
